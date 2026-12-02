@@ -1,0 +1,34 @@
+Test videos (never seen in training): ['VID05', 'VID12']
+Loaded cached logits from test_logits.npz
+  VID05: 2345 frames
+  VID12: 1091 frames
+
+=== calibrate on VID05, evaluate on VID12 ===
+T = 2.521
+method                     ECE     NLL     F1  n(p>=.9)  present  n(p>=.99)  present
+uncalibrated            0.0428  0.3025  0.412      1404    0.924       1181    0.953
+temperature             0.0262  0.1745  0.412      1078    0.965        368    0.995
+platt_per_instrument    0.0230  0.1797  0.312       953    0.967        402    0.983
+per-instrument ECE (uncalibrated -> temperature -> Platt):
+  grasper    0.0567 -> 0.0505 -> 0.0406
+  bipolar    0.0810 -> 0.0781 -> 0.0409
+  hook       0.0591 -> 0.0420 -> 0.0455
+  scissors   0.0279 -> 0.0143 -> 0.0238
+  clipper    0.0413 -> 0.0311 -> 0.0390
+  irrigator  0.0112 -> 0.0282 -> 0.0195
+
+=== calibrate on VID12, evaluate on VID05 ===
+T = 2.929
+method                     ECE     NLL     F1  n(p>=.9)  present  n(p>=.99)  present
+uncalibrated            0.0507  0.3015  0.506      2371    0.881       1804    0.943
+temperature             0.0535  0.2204  0.506      1406    0.973        503    0.988
+platt_per_instrument    0.0427  0.3046  0.451      1561    0.955        774    0.990
+per-instrument ECE (uncalibrated -> temperature -> Platt):
+  grasper    0.0775 -> 0.0532 -> 0.0353
+  bipolar    0.0445 -> 0.0567 -> 0.0424
+  hook       0.0590 -> 0.0841 -> 0.0242
+  scissors   0.0405 -> 0.0889 -> 0.1068
+  clipper    0.0388 -> 0.0541 -> 0.1089
+  irrigator  0.0525 -> 0.0635 -> 0.0452
+
+Saved /Users/katsutoshimakino/GitHub/surgical-video-ai-learning/playground/calibration-instrument-recognition/outputs/day182_reliability.png

@@ -1,0 +1,192 @@
+{
+  "test_videos": [
+    "VID05",
+    "VID12"
+  ],
+  "folds": [
+    {
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "temperature": 2.5209749944516995,
+      "platt_a": {
+        "grasper": 0.474,
+        "bipolar": 0.061,
+        "hook": 0.417,
+        "scissors": 0.282,
+        "clipper": 0.347,
+        "irrigator": 0.212
+      },
+      "platt_b": {
+        "grasper": -0.219,
+        "bipolar": -2.335,
+        "hook": -1.056,
+        "scissors": -2.563,
+        "clipper": -1.468,
+        "irrigator": -1.572
+      },
+      "methods": {
+        "uncalibrated": {
+          "ece_pooled": 0.04281407650329302,
+          "nll_pooled": 0.30247560143470764,
+          "macro_f1_at_0.5": 0.4116194658504624,
+          "mean_p": 0.24044427275657654,
+          "fraction_present": 0.23357775807380676,
+          "p>=0.90": {
+            "count": 1404,
+            "fraction_present": 0.9237892031669617
+          },
+          "p>=0.99": {
+            "count": 1181,
+            "fraction_present": 0.9534292817115784
+          },
+          "ece_per_instrument": {
+            "grasper": 0.056664768502280104,
+            "bipolar": 0.08095126061002006,
+            "hook": 0.059090933821391994,
+            "scissors": 0.02786496986707482,
+            "clipper": 0.041333882031534604,
+            "irrigator": 0.011231575258960564
+          }
+        },
+        "temperature": {
+          "ece_pooled": 0.02618368704633413,
+          "nll_pooled": 0.17450299859046936,
+          "macro_f1_at_0.5": 0.4116194658504624,
+          "mean_p": 0.2454291731119156,
+          "fraction_present": 0.23357775807380676,
+          "p>=0.90": {
+            "count": 1078,
+            "fraction_present": 0.9647495150566101
+          },
+          "p>=0.99": {
+            "count": 368,
+            "fraction_present": 0.9945651888847351
+          },
+          "ece_per_instrument": {
+            "grasper": 0.05052364934116302,
+            "bipolar": 0.0780554695582439,
+            "hook": 0.04197188477031032,
+            "scissors": 0.014303990697793792,
+            "clipper": 0.031054651238345204,
+            "irrigator": 0.028232993027084357
+          }
+        },
+        "platt_per_instrument": {
+          "ece_pooled": 0.022962390818435232,
+          "nll_pooled": 0.1796910428820697,
+          "macro_f1_at_0.5": 0.3118239735062165,
+          "mean_p": 0.21580792018609027,
+          "fraction_present": 0.23357775807380676,
+          "p>=0.90": {
+            "count": 953,
+            "fraction_present": 0.9674711227416992
+          },
+          "p>=0.99": {
+            "count": 402,
+            "fraction_present": 0.9825870394706726
+          },
+          "ece_per_instrument": {
+            "grasper": 0.040610379708212095,
+            "bipolar": 0.0409406919676924,
+            "hook": 0.04551512495022963,
+            "scissors": 0.02381932387841205,
+            "clipper": 0.038962565637369856,
+            "irrigator": 0.019511451360850588
+          }
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "temperature": 2.9285495716025145,
+      "platt_a": {
+        "grasper": 0.468,
+        "bipolar": 0.178,
+        "hook": 0.506,
+        "scissors": 0.355,
+        "clipper": 0.314,
+        "irrigator": 1.592
+      },
+      "platt_b": {
+        "grasper": -0.491,
+        "bipolar": -1.012,
+        "hook": -0.633,
+        "scissors": 0.301,
+        "clipper": 0.777,
+        "irrigator": -17.237
+      },
+      "methods": {
+        "uncalibrated": {
+          "ece_pooled": 0.0506948394147519,
+          "nll_pooled": 0.30154386162757874,
+          "macro_f1_at_0.5": 0.5062579765765322,
+          "mean_p": 0.21948787569999695,
+          "fraction_present": 0.1963752657175064,
+          "p>=0.90": {
+            "count": 2371,
+            "fraction_present": 0.8814846277236938
+          },
+          "p>=0.99": {
+            "count": 1804,
+            "fraction_present": 0.9429046511650085
+          },
+          "ece_per_instrument": {
+            "grasper": 0.07752912529329183,
+            "bipolar": 0.0444879135365155,
+            "hook": 0.059034993507460484,
+            "scissors": 0.04052150167350067,
+            "clipper": 0.038789902703423515,
+            "irrigator": 0.052473178488025664
+          }
+        },
+        "temperature": {
+          "ece_pooled": 0.05352340943928656,
+          "nll_pooled": 0.22039486467838287,
+          "macro_f1_at_0.5": 0.5062579765765322,
+          "mean_p": 0.24922440946102142,
+          "fraction_present": 0.1963752657175064,
+          "p>=0.90": {
+            "count": 1406,
+            "fraction_present": 0.9729729890823364
+          },
+          "p>=0.99": {
+            "count": 503,
+            "fraction_present": 0.9880715608596802
+          },
+          "ece_per_instrument": {
+            "grasper": 0.053194928340026065,
+            "bipolar": 0.05674381411231277,
+            "hook": 0.08409393256637396,
+            "scissors": 0.08886465506274689,
+            "clipper": 0.05405448587464371,
+            "irrigator": 0.06353778875649357
+          }
+        },
+        "platt_per_instrument": {
+          "ece_pooled": 0.042706760401327606,
+          "nll_pooled": 0.304575502588759,
+          "macro_f1_at_0.5": 0.4512019355992709,
+          "mean_p": 0.22580480584562376,
+          "fraction_present": 0.1963752657175064,
+          "p>=0.90": {
+            "count": 1561,
+            "fraction_present": 0.9551569223403931
+          },
+          "p>=0.99": {
+            "count": 774,
+            "fraction_present": 0.9896640777587891
+          },
+          "ece_per_instrument": {
+            "grasper": 0.035338979296578234,
+            "bipolar": 0.042396880690596016,
+            "hook": 0.024154096436159393,
+            "scissors": 0.10684267004646361,
+            "clipper": 0.10892826394369423,
+            "irrigator": 0.04518719618591128
+          }
+        }
+      }
+    }
+  ]
+}
