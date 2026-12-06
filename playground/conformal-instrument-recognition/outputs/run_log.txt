@@ -1,0 +1,35 @@
+VID05: 2345 frames, positives per instrument {'grasper': 1489, 'bipolar': 98, 'hook': 932, 'scissors': 35, 'clipper': 103, 'irrigator': 106}
+VID12: 1091 frames, positives per instrument {'grasper': 781, 'bipolar': 100, 'hook': 571, 'scissors': 29, 'clipper': 48, 'irrigator': 0}
+
+=== Experiment 1: cross-video ===
+VID05->VID12 a=0.10 pooled                           cov=0.933 (present 0.880, absent 0.949) single=0.978 both=0.000 empty=0.022 single_acc=0.9537644486098095
+VID05->VID12 a=0.10 pooled_per_instrument            cov=0.931 (present 0.888, absent 0.944) single=0.964 both=0.007 empty=0.028 single_acc=0.9577063202914621
+VID05->VID12 a=0.10 class_conditional_per_instrument cov=0.939 (present 0.929, absent 0.942) single=0.815 both=0.176 empty=0.009 single_acc=0.9360824742268041
+VID05->VID12 a=0.01 pooled                           cov=0.982 (present 0.942, absent 0.994) single=0.796 both=0.204 empty=0.000 single_acc=0.977538875023997
+VID05->VID12 a=0.01 pooled_per_instrument            cov=0.985 (present 0.957, absent 0.994) single=0.710 both=0.290 empty=0.000 single_acc=0.9791218252260009
+VID05->VID12 a=0.01 class_conditional_per_instrument cov=0.987 (present 0.991, absent 0.986) single=0.413 both=0.587 empty=0.000 single_acc=0.968530174009626
+VID12->VID05 a=0.10 pooled                           cov=0.827 (present 0.724, absent 0.853) single=0.858 both=0.000 empty=0.142 single_acc=0.9640579710144928
+VID12->VID05 a=0.10 pooled_per_instrument            cov=0.765 (present 0.791, absent 0.759) single=0.804 both=0.000 empty=0.196 single_acc=0.9517454706142289
+VID12->VID05 a=0.10 class_conditional_per_instrument cov=0.766 (present 0.791, absent 0.760) single=0.691 both=0.304 empty=0.005 single_acc=0.6678325275177451
+VID12->VID05 a=0.01 pooled                           cov=0.994 (present 0.972, absent 0.999) single=0.473 both=0.527 empty=0.000 single_acc=0.9870832081706218
+VID12->VID05 a=0.01 pooled_per_instrument            cov=0.985 (present 0.953, absent 0.993) single=0.499 both=0.501 empty=0.000 single_acc=0.9705254164886801
+VID12->VID05 a=0.01 class_conditional_per_instrument cov=0.940 (present 0.969, absent 0.934) single=0.252 both=0.748 empty=0.000 single_acc=0.7636107193229901
+
+=== Experiment 2: within-video random split (200 repetitions, pooled per instrument) ===
+VID05 a=0.10 coverage mean 0.900 [5-95%: 0.890-0.909] | if present mean 0.855 (5%: 0.841)
+VID05 a=0.01 coverage mean 0.990 [5-95%: 0.988-0.993] | if present mean 0.973 (5%: 0.964)
+VID12 a=0.10 coverage mean 0.901 [5-95%: 0.885-0.914] | if present mean 0.883 (5%: 0.863)
+VID12 a=0.01 coverage mean 0.991 [5-95%: 0.987-0.995] | if present mean 0.981 (5%: 0.969)
+
+=== Experiment 3: within-video temporal split (first half -> second half) ===
+VID05 a=0.10 coverage 0.847 (present 0.750, absent 0.864)
+VID05 a=0.01 coverage 0.952 (present 0.819, absent 0.974)
+VID12 a=0.10 coverage 0.864 (present 0.800, absent 0.883)
+VID12 a=0.01 coverage 0.966 (present 0.905, absent 0.984)
+
+=== Experiment 4: conformal (pooled, alpha=0.1) vs temperature rule with the same number of committed answers ===
+VID05->VID12: q_hat=0.2858 (commit 'present' if p>=0.7142, 'absent' if p<=0.2858); T=2.52; committed 6402/6546; errors conformal 296, temperature 296; same pairs 6402/6402
+VID12->VID05: q_hat=0.0542 (commit 'present' if p>=0.9458, 'absent' if p<=0.0542); T=2.93; committed 12075/14070; errors conformal 434, temperature 434; same pairs 12075/12075
+
+Saved /Users/katsutoshimakino/GitHub/surgical-video-ai-learning/playground/conformal-instrument-recognition/outputs/day186_results.json
+Saved /Users/katsutoshimakino/GitHub/surgical-video-ai-learning/playground/conformal-instrument-recognition/outputs/day186_coverage.png

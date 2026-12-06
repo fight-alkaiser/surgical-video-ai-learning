@@ -1,0 +1,1174 @@
+{
+  "cross_video": [
+    {
+      "coverage": 0.9327833791628476,
+      "coverage_if_present": 0.8796599084368869,
+      "coverage_if_absent": 0.9489734901335459,
+      "frac_single": 0.9780018331805683,
+      "frac_both": 0.0,
+      "frac_empty": 0.021998166819431713,
+      "single_accuracy": 0.9537644486098095,
+      "missed_present_as_absent": 142,
+      "missed_absent_as_present": 154,
+      "missed_empty": 144,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.9641485275288092,
+          "coverage_if_absent": 0.7419354838709677,
+          "frac_single": 0.9605866177818515
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.51,
+          "coverage_if_absent": 0.9303733602421796,
+          "frac_single": 0.9688359303391384
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 0.9439579684763573,
+          "coverage_if_absent": 0.8269230769230769,
+          "frac_single": 0.9477543538038496
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.9981167608286252,
+          "frac_single": 1.0
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.041666666666666664,
+          "coverage_if_absent": 1.0,
+          "frac_single": 1.0
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.9862511457378552,
+          "frac_single": 0.9908340971585701
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.1,
+      "method": "pooled",
+      "q_present_absent": [
+        [
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576
+        ],
+        [
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576,
+          0.28576
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9311029636419187,
+      "coverage_if_present": 0.8881621975147155,
+      "coverage_if_absent": 0.9441897548335659,
+      "frac_single": 0.9644057439657806,
+      "frac_both": 0.007485487320501069,
+      "frac_empty": 0.028108768713718302,
+      "single_accuracy": 0.9577063202914621,
+      "missed_present_as_absent": 139,
+      "missed_absent_as_present": 128,
+      "missed_empty": 184,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.9910371318822023,
+          "coverage_if_absent": 0.8193548387096774,
+          "frac_single": 0.9550870760769936
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.41,
+          "coverage_if_absent": 0.8768920282542886,
+          "frac_single": 0.8780934922089826
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 0.9492119089316988,
+          "coverage_if_absent": 0.8423076923076923,
+          "frac_single": 0.9706691109074244
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.9981167608286252,
+          "frac_single": 0.999083409715857
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.020833333333333332,
+          "coverage_if_absent": 0.99712368168744,
+          "frac_single": 0.9926672777268561
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.9862511457378552,
+          "frac_single": 0.9908340971585701
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.1,
+      "method": "pooled_per_instrument",
+      "q_present_absent": [
+        [
+          0.74452,
+          0.02055,
+          0.37582,
+          0.09624,
+          0.05235,
+          0.24312
+        ],
+        [
+          0.74452,
+          0.02055,
+          0.37582,
+          0.09624,
+          0.05235,
+          0.24312
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9390467461044913,
+      "coverage_if_present": 0.9287115761935906,
+      "coverage_if_absent": 0.9421965317919075,
+      "frac_single": 0.8150015276504736,
+      "frac_both": 0.17613809960281088,
+      "frac_empty": 0.008860372746715552,
+      "single_accuracy": 0.9360824742268041,
+      "missed_present_as_absent": 90,
+      "missed_absent_as_present": 251,
+      "missed_empty": 58,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.9782330345710627,
+          "coverage_if_absent": 0.864516129032258,
+          "frac_single": 0.9321723189734189
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.8617558022199798,
+          "frac_single": 0.2392300641613199
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 0.9281961471103327,
+          "coverage_if_absent": 0.8480769230769231,
+          "frac_single": 0.9468377635197067
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.2413793103448276,
+          "coverage_if_absent": 0.9981167608286252,
+          "frac_single": 0.9706691109074244
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.3958333333333333,
+          "coverage_if_absent": 0.9923298178331735,
+          "frac_single": 0.9688359303391384
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.9798350137488543,
+          "frac_single": 0.8322639780018332
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.1,
+      "method": "class_conditional_per_instrument",
+      "q_present_absent": [
+        [
+          0.39569,
+          1.0,
+          0.19052,
+          0.99764,
+          0.99885,
+          0.99982
+        ],
+        [
+          0.95522,
+          0.00657,
+          0.42067,
+          0.06615,
+          0.02318,
+          0.10949
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9821264894592118,
+      "coverage_if_present": 0.9424460431654677,
+      "coverage_if_absent": 0.9942196531791907,
+      "frac_single": 0.7957531316834708,
+      "frac_both": 0.2042468683165292,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.977538875023997,
+      "missed_present_as_absent": 88,
+      "missed_absent_as_present": 29,
+      "missed_empty": 0,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.998719590268886,
+          "coverage_if_absent": 0.9354838709677419,
+          "frac_single": 0.5811182401466545
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.62,
+          "coverage_if_absent": 0.9989909182643795,
+          "frac_single": 0.8001833180568286
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9846153846153847,
+          "frac_single": 0.5682859761686526
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.3103448275862069,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9569202566452796
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.3958333333333333,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9578368469294225
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9101741521539871
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.01,
+      "method": "pooled",
+      "q_present_absent": [
+        [
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865
+        ],
+        [
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865,
+          0.99865
+        ]
+      ]
+    },
+    {
+      "coverage": 0.985181790406355,
+      "coverage_if_present": 0.9574885546108568,
+      "coverage_if_absent": 0.9936216862666932,
+      "frac_single": 0.709746410021387,
+      "frac_both": 0.2902535899786129,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.9791218252260009,
+      "missed_present_as_absent": 65,
+      "missed_absent_as_present": 32,
+      "missed_empty": 0,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.998719590268886,
+          "coverage_if_absent": 0.932258064516129,
+          "frac_single": 0.6168652612282309
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.98,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.14115490375802017
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9788461538461538,
+          "frac_single": 0.6296975252062328
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.034482758620689655,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9963336388634281
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.2916666666666667,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9725022914757103
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.9019248395967002
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.01,
+      "method": "pooled_per_instrument",
+      "q_present_absent": [
+        [
+          0.99804,
+          1.0,
+          0.99733,
+          0.97418,
+          0.99539,
+          0.99883
+        ],
+        [
+          0.99804,
+          1.0,
+          0.99733,
+          0.97418,
+          0.99539,
+          0.99883
+        ]
+      ]
+    },
+    {
+      "coverage": 0.987014970974641,
+      "coverage_if_present": 0.9914977109221713,
+      "coverage_if_absent": 0.9856487941000598,
+      "frac_single": 0.4126183929117018,
+      "frac_both": 0.5873816070882982,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.968530174009626,
+      "missed_present_as_absent": 13,
+      "missed_absent_as_present": 72,
+      "missed_empty": 0,
+      "n_pairs": 6546,
+      "n_present": 1529,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 781,
+          "coverage_if_present": 0.998719590268886,
+          "coverage_if_absent": 0.9354838709677419,
+          "frac_single": 0.608615948670944
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9556004036326943,
+          "frac_single": 0.08799266727772685
+        },
+        "hook": {
+          "n_present": 571,
+          "coverage_if_present": 0.9964973730297724,
+          "coverage_if_absent": 0.9884615384615385,
+          "frac_single": 0.6067827681026581
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9990583804143126,
+          "frac_single": 0.0009165902841429881
+        },
+        "clipper": {
+          "n_present": 48,
+          "coverage_if_present": 0.7916666666666666,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.7250229147571036
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.999083409715857,
+          "frac_single": 0.4463794683776352
+        }
+      },
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "alpha": 0.01,
+      "method": "class_conditional_per_instrument",
+      "q_present_absent": [
+        [
+          0.98756,
+          null,
+          0.99441,
+          null,
+          1.0,
+          1.0
+        ],
+        [
+          0.99903,
+          0.64179,
+          0.99912,
+          0.92947,
+          0.98613,
+          0.93411
+        ]
+      ]
+    },
+    {
+      "coverage": 0.827363184079602,
+      "coverage_if_present": 0.7242128121606949,
+      "coverage_if_absent": 0.8525692049173078,
+      "frac_single": 0.8582089552238806,
+      "frac_both": 0.0,
+      "frac_empty": 0.1417910447761194,
+      "single_accuracy": 0.9640579710144928,
+      "missed_present_as_absent": 219,
+      "missed_absent_as_present": 215,
+      "missed_empty": 1995,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.7387508394895903,
+          "coverage_if_absent": 0.42990654205607476,
+          "frac_single": 0.6784648187633262
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.20408163265306123,
+          "coverage_if_absent": 0.9501557632398754,
+          "frac_single": 0.9535181236673774
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 0.8766094420600858,
+          "coverage_if_absent": 0.7438075017692852,
+          "frac_single": 0.828997867803838
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 0.02857142857142857,
+          "coverage_if_absent": 0.8943722943722944,
+          "frac_single": 0.8946695095948828
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 0.5339805825242718,
+          "coverage_if_absent": 0.9183764495985727,
+          "frac_single": 0.9245202558635395
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.07547169811320754,
+          "coverage_if_absent": 0.8758374274229567,
+          "frac_single": 0.8690831556503198
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.1,
+      "method": "pooled",
+      "q_present_absent": [
+        [
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416
+        ],
+        [
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416,
+          0.05416
+        ]
+      ]
+    },
+    {
+      "coverage": 0.7653873489694385,
+      "coverage_if_present": 0.7908070937386898,
+      "coverage_if_absent": 0.7591757318475281,
+      "frac_single": 0.8041933191186923,
+      "frac_both": 0.0,
+      "frac_empty": 0.19580668088130776,
+      "single_accuracy": 0.9517454706142289,
+      "missed_present_as_absent": 239,
+      "missed_absent_as_present": 307,
+      "missed_empty": 2755,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.8697112155809268,
+          "coverage_if_absent": 0.6156542056074766,
+          "frac_single": 0.8810234541577825
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.23469387755102042,
+          "coverage_if_absent": 0.9862038273253226,
+          "frac_single": 0.9982942430703625
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 0.9184549356223176,
+          "coverage_if_absent": 0.8966737438075018,
+          "frac_single": 0.9769722814498933
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.5926406926406926,
+          "frac_single": 0.5837953091684435
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 0.0970873786407767,
+          "coverage_if_absent": 0.7497769848349688,
+          "frac_single": 0.7253731343283583
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.009433962264150943,
+          "coverage_if_absent": 0.6806610093791872,
+          "frac_single": 0.6597014925373135
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.1,
+      "method": "pooled_per_instrument",
+      "q_present_absent": [
+        [
+          0.27968,
+          0.42477,
+          0.40163,
+          0.0003,
+          0.00029,
+          0.00106
+        ],
+        [
+          0.27968,
+          0.42477,
+          0.40163,
+          0.0003,
+          0.00029,
+          0.00106
+        ]
+      ]
+    },
+    {
+      "coverage": 0.7658848614072494,
+      "coverage_if_present": 0.7911690191820485,
+      "coverage_if_absent": 0.7597063765808791,
+      "frac_single": 0.6909026297085998,
+      "frac_both": 0.3044776119402985,
+      "frac_empty": 0.004619758351101635,
+      "single_accuracy": 0.6678325275177451,
+      "missed_present_as_absent": 556,
+      "missed_absent_as_present": 2673,
+      "missed_empty": 65,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.7152451309603761,
+          "coverage_if_absent": 0.9567757009345794,
+          "frac_single": 0.877185501066098
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.4897959183673469,
+          "coverage_if_absent": 0.9554962171784601,
+          "frac_single": 0.5202558635394456
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 0.8894849785407726,
+          "coverage_if_absent": 0.9292285916489739,
+          "frac_single": 0.9722814498933902
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.5476190476190477,
+          "frac_single": 0.7842217484008529
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.6788581623550402,
+          "frac_single": 0.650319829424307
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.6806610093791872,
+          "frac_single": 0.3411513859275053
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.1,
+      "method": "class_conditional_per_instrument",
+      "q_present_absent": [
+        [
+          0.04174,
+          1.0,
+          0.10578,
+          1.0,
+          1.0,
+          null
+        ],
+        [
+          0.99301,
+          0.0676,
+          0.677,
+          0.00016,
+          8e-05,
+          0.00106
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9938877043354656,
+      "coverage_if_present": 0.9717698154180239,
+      "coverage_if_absent": 0.9992924736888653,
+      "frac_single": 0.4732054015636105,
+      "frac_both": 0.5267945984363894,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.9870832081706218,
+      "missed_present_as_absent": 78,
+      "missed_absent_as_present": 8,
+      "missed_empty": 0,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.9993284083277367,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.11727078891257996
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.3673469387755102,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.7006396588486141
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9943382873319179,
+          "frac_single": 0.3501066098081023
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.4886993603411514
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 0.9320388349514563,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.6439232409381663
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.9245283018867925,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.538592750533049
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.01,
+      "method": "pooled",
+      "q_present_absent": [
+        [
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993
+        ],
+        [
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993,
+          0.99993
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9852878464818763,
+      "coverage_if_present": 0.9529496923633731,
+      "coverage_if_absent": 0.9931900592553286,
+      "frac_single": 0.49914712153518126,
+      "frac_both": 0.5008528784648187,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.9705254164886801,
+      "missed_present_as_absent": 130,
+      "missed_absent_as_present": 77,
+      "missed_empty": 0,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.9993284083277367,
+          "coverage_if_absent": 0.9976635514018691,
+          "frac_single": 0.14413646055437102
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.4897959183673469,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.46780383795309166
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 0.9967811158798283,
+          "coverage_if_absent": 0.9886765746638358,
+          "frac_single": 0.549680170575693
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.4597014925373134
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.3957356076759062
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.2830188679245283,
+          "coverage_if_absent": 0.9736489504242966,
+          "frac_single": 0.9778251599147122
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.01,
+      "method": "pooled_per_instrument",
+      "q_present_absent": [
+        [
+          0.99987,
+          1.0,
+          0.9984,
+          0.99996,
+          1.0,
+          0.60769
+        ],
+        [
+          0.99987,
+          1.0,
+          0.9984,
+          0.99996,
+          1.0,
+          0.60769
+        ]
+      ]
+    },
+    {
+      "coverage": 0.9404406538734897,
+      "coverage_if_present": 0.9685124864277959,
+      "coverage_if_absent": 0.9335809675422305,
+      "frac_single": 0.251954513148543,
+      "frac_both": 0.748045486851457,
+      "frac_empty": 0.0,
+      "single_accuracy": 0.7636107193229901,
+      "missed_present_as_absent": 87,
+      "missed_absent_as_present": 751,
+      "missed_empty": 0,
+      "n_pairs": 14070,
+      "n_present": 2763,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 1489,
+          "coverage_if_present": 0.9563465413028879,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.30831556503198293
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.9081632653061225,
+          "coverage_if_absent": 0.9973297730307076,
+          "frac_single": 0.19147121535181236
+        },
+        "hook": {
+          "n_present": 932,
+          "coverage_if_present": 0.9860515021459227,
+          "coverage_if_absent": 0.9915074309978769,
+          "frac_single": 0.6405117270788913
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.8082251082251082,
+          "frac_single": 0.20085287846481875
+        },
+        "clipper": {
+          "n_present": 103,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.8969669937555754,
+          "frac_single": 0.13688699360341153
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9736489504242966,
+          "frac_single": 0.03368869936034115
+        }
+      },
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "alpha": 0.01,
+      "method": "class_conditional_per_instrument",
+      "q_present_absent": [
+        [
+          0.76467,
+          1.0,
+          0.99149,
+          null,
+          null,
+          null
+        ],
+        [
+          0.99999,
+          0.97977,
+          0.99946,
+          0.00928,
+          0.01857,
+          0.60769
+        ]
+      ]
+    }
+  ],
+  "within_video_random": [
+    {
+      "video": "VID05",
+      "alpha": 0.1,
+      "coverage_mean": 0.8998969877806196,
+      "coverage_p05": 0.8904376243250923,
+      "coverage_p95": 0.9090650753054845,
+      "coverage_if_present_mean": 0.8549055032207354,
+      "coverage_if_present_p05": 0.84135132044084
+    },
+    {
+      "video": "VID05",
+      "alpha": 0.01,
+      "coverage_mean": 0.9904703040636545,
+      "coverage_p05": 0.9876314293833476,
+      "coverage_p95": 0.9930377948280762,
+      "coverage_if_present_mean": 0.9732687151595772,
+      "coverage_if_present_p05": 0.9641124866437847
+    },
+    {
+      "video": "VID12",
+      "alpha": 0.1,
+      "coverage_mean": 0.9009737484737486,
+      "coverage_p05": 0.8852106227106227,
+      "coverage_p95": 0.9142551892551892,
+      "coverage_if_present_mean": 0.8831755246480966,
+      "coverage_if_present_p05": 0.8631159480750645
+    },
+    {
+      "video": "VID12",
+      "alpha": 0.01,
+      "coverage_mean": 0.9911263736263737,
+      "coverage_p05": 0.9865689865689866,
+      "coverage_p95": 0.9945054945054945,
+      "coverage_if_present_mean": 0.9805005992276427,
+      "coverage_if_present_p05": 0.9685441648370208
+    }
+  ],
+  "within_video_temporal": [
+    {
+      "coverage": 0.8471156578573459,
+      "coverage_if_present": 0.7497556207233627,
+      "coverage_if_absent": 0.8636741479634248,
+      "frac_single": 0.8554987212276215,
+      "frac_both": 0.03523728331912475,
+      "frac_empty": 0.10926399545325377,
+      "single_accuracy": 0.9490117920611194,
+      "missed_present_as_absent": 154,
+      "missed_absent_as_present": 153,
+      "missed_empty": 769,
+      "n_pairs": 7038,
+      "n_present": 1023,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 538,
+          "coverage_if_present": 0.9479553903345725,
+          "coverage_if_absent": 0.889763779527559,
+          "frac_single": 0.8107416879795396
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.17346938775510204,
+          "coverage_if_absent": 0.7488372093023256,
+          "frac_single": 0.7578857630008525
+        },
+        "hook": {
+          "n_present": 213,
+          "coverage_if_present": 0.9765258215962441,
+          "coverage_if_absent": 0.9697916666666667,
+          "frac_single": 0.9778346121057119
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 0.02857142857142857,
+          "coverage_if_absent": 0.8725834797891037,
+          "frac_single": 0.8687127024722933
+        },
+        "clipper": {
+          "n_present": 33,
+          "coverage_if_present": 0.7575757575757576,
+          "coverage_if_absent": 0.9491228070175438,
+          "frac_single": 0.9727195225916454
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.05660377358490566,
+          "coverage_if_absent": 0.767572633552015,
+          "frac_single": 0.7450980392156863
+        }
+      },
+      "video": "VID05",
+      "alpha": 0.1
+    },
+    {
+      "coverage": 0.9515487354362034,
+      "coverage_if_present": 0.8191593352883676,
+      "coverage_if_absent": 0.9740648379052369,
+      "frac_single": 0.7279056550156294,
+      "frac_both": 0.26342710997442453,
+      "frac_empty": 0.008667235009946008,
+      "single_accuracy": 0.9453445246925629,
+      "missed_present_as_absent": 181,
+      "missed_absent_as_present": 99,
+      "missed_empty": 61,
+      "n_pairs": 7038,
+      "n_present": 1023,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 538,
+          "coverage_if_present": 0.9907063197026023,
+          "coverage_if_absent": 0.9937007874015747,
+          "frac_single": 0.2932651321398124
+        },
+        "bipolar": {
+          "n_present": 98,
+          "coverage_if_present": 0.21428571428571427,
+          "coverage_if_absent": 0.9376744186046512,
+          "frac_single": 0.947996589940324
+        },
+        "hook": {
+          "n_present": 213,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.36231884057971014
+        },
+        "scissors": {
+          "n_present": 35,
+          "coverage_if_present": 0.34285714285714286,
+          "coverage_if_absent": 0.976274165202109,
+          "frac_single": 0.9369138959931799
+        },
+        "clipper": {
+          "n_present": 33,
+          "coverage_if_present": 0.9393939393939394,
+          "coverage_if_absent": 0.9982456140350877,
+          "frac_single": 0.8473998294970162
+        },
+        "irrigator": {
+          "n_present": 106,
+          "coverage_if_present": 0.2641509433962264,
+          "coverage_if_absent": 0.9475164011246485,
+          "frac_single": 0.979539641943734
+        }
+      },
+      "video": "VID05",
+      "alpha": 0.01
+    },
+    {
+      "coverage": 0.8641636141636142,
+      "coverage_if_present": 0.7997311827956989,
+      "coverage_if_absent": 0.8830963665086888,
+      "frac_single": 0.909035409035409,
+      "frac_both": 0.0,
+      "frac_empty": 0.09096459096459096,
+      "single_accuracy": 0.9506380120886501,
+      "missed_present_as_absent": 77,
+      "missed_absent_as_present": 70,
+      "missed_empty": 298,
+      "n_pairs": 3276,
+      "n_present": 744,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 374,
+          "coverage_if_present": 0.9652406417112299,
+          "coverage_if_absent": 0.7558139534883721,
+          "frac_single": 0.978021978021978
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.39,
+          "coverage_if_absent": 0.8363228699551569,
+          "frac_single": 0.836996336996337
+        },
+        "hook": {
+          "n_present": 218,
+          "coverage_if_present": 0.8944954128440367,
+          "coverage_if_absent": 0.8658536585365854,
+          "frac_single": 0.9505494505494505
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.9555125725338491,
+          "frac_single": 0.9304029304029304
+        },
+        "clipper": {
+          "n_present": 23,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.8910133843212237,
+          "frac_single": 0.8626373626373627
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.8956043956043956,
+          "frac_single": 0.8956043956043956
+        }
+      },
+      "video": "VID12",
+      "alpha": 0.1
+    },
+    {
+      "coverage": 0.9658119658119658,
+      "coverage_if_present": 0.9045698924731183,
+      "coverage_if_absent": 0.9838072669826224,
+      "frac_single": 0.7774725274725275,
+      "frac_both": 0.2213064713064713,
+      "frac_empty": 0.001221001221001221,
+      "single_accuracy": 0.9575971731448764,
+      "missed_present_as_absent": 68,
+      "missed_absent_as_present": 40,
+      "missed_empty": 4,
+      "n_pairs": 3276,
+      "n_present": 744,
+      "per_instrument": {
+        "grasper": {
+          "n_present": 374,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9069767441860465,
+          "frac_single": 0.6007326007326007
+        },
+        "bipolar": {
+          "n_present": 100,
+          "coverage_if_present": 0.61,
+          "coverage_if_absent": 0.9753363228699552,
+          "frac_single": 0.8608058608058609
+        },
+        "hook": {
+          "n_present": 218,
+          "coverage_if_present": 1.0,
+          "coverage_if_absent": 0.9847560975609756,
+          "frac_single": 0.5787545787545788
+        },
+        "scissors": {
+          "n_present": 29,
+          "coverage_if_present": 0.0,
+          "coverage_if_absent": 0.9980657640232108,
+          "frac_single": 0.9926739926739927
+        },
+        "clipper": {
+          "n_present": 23,
+          "coverage_if_present": 0.8695652173913043,
+          "coverage_if_absent": 1.0,
+          "frac_single": 0.6318681318681318
+        },
+        "irrigator": {
+          "n_present": 0,
+          "coverage_if_present": null,
+          "coverage_if_absent": 0.9853479853479854,
+          "frac_single": 1.0
+        }
+      },
+      "video": "VID12",
+      "alpha": 0.01
+    }
+  ],
+  "temperature_comparison": [
+    {
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "T": 2.5209749944516995,
+      "q_hat": 0.2857585475948027,
+      "n_pairs": 6546,
+      "n_committed": 6402,
+      "conformal_errors": 296,
+      "temperature_errors": 296,
+      "temperature_confidence_cutoff": 0.5902679222865655,
+      "same_committed_pairs": 6402
+    },
+    {
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "T": 2.9285495716025145,
+      "q_hat": 0.054161722424794445,
+      "n_pairs": 14070,
+      "n_committed": 12075,
+      "conformal_errors": 434,
+      "temperature_errors": 434,
+      "temperature_confidence_cutoff": 0.7264444726565538,
+      "same_committed_pairs": 12075
+    }
+  ]
+}
