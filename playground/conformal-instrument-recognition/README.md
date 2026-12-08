@@ -1,9 +1,8 @@
 # Conformal Prediction on Our Own Instrument Classifier
 
-Day186 of the "surgeon learning surgical video AI" series.
-
-> **Status: draft.** Interpretation drafted after discussion with the owner;
-> awaiting the owner's review before this is pushed.
+Day186 of the "surgeon learning surgical video AI" series. Day188 (holding
+back by the cost of each error, same model) is added at the end:
+[Day188](#day188-answer-or-hold-back-by-the-cost-of-each-error).
 
 ## Why
 
@@ -254,3 +253,197 @@ promise about all cases together said nothing about scissors or clipper.
 - Guo et al. On Calibration of Modern Neural Networks. ICML 2017
   (Day181-182, temperature scaling).
 - Day182: `../calibration-instrument-recognition/` (same model, same logits).
+
+---
+
+# Day188: answer or hold back by the cost of each error
+
+## Why
+
+Day187 read Kompa, Snoek & Beam, *Second opinion needed: communicating
+uncertainty in medical machine learning*, npj Digital Medicine 2021
+([doi:10.1038/s41746-020-00367-3](https://doi.org/10.1038/s41746-020-00367-3)).
+Its eq. 6 scores a model that may hold back: a correct answer costs 0,
+holding back costs α, a wrong answer costs 1. The owner's point was that for
+CVS the two wrong answers are not equally bad: a false "achieved" is far
+worse than a false "not achieved" (the surgeon can keep dissecting, or bail
+out if CVS never comes).
+
+Today gives the two errors different costs and lets the Day182 classifier
+choose, for every (frame, instrument) pair, between **say "present"**,
+**say "absent"** and **hold back**. "Present" stands in for "CVS achieved".
+
+## Setup
+
+**Scoring as penalty points.** Every answer the model gives is scored, and
+the model tries to lose as few points as possible:
+
+| what happens | penalty |
+|---|---|
+| the answer is right | 0 |
+| the model holds back ("not sure yet") | 1 |
+| it says "absent", but the instrument is there | 2 (twice as bad as holding back) |
+| it says "present", but the instrument is not there | **c** |
+
+c is how much worse a false "present" (= false "CVS achieved") is than
+holding back. We try c = 2, 10 and 100. c = 100 means "a false 'achieved' is
+100 times worse than saying 'not sure yet'". These numbers are our own
+assumptions, chosen to make the asymmetry visible; they are not clinical
+estimates.
+
+**How the model chooses.** For each frame and instrument, the model has a
+probability p that the instrument is present. It works out the penalty it
+should expect from each of the three choices and picks the smallest:
+
+- say "present": it is wrong with probability 1 − p, so expect (1 − p) × c
+- say "absent": it is wrong with probability p, so expect p × 2
+- hold back: always 1
+
+Example, c = 100 and p = 0.95: saying "present" expects 0.05 × 100 = 5
+points, holding back costs 1, saying "absent" expects 0.95 × 2 = 1.9. The
+model holds back. Only when p is above 0.99 does "present" become the
+cheapest choice (0.01 × 100 = 1).
+
+In general: "absent" whenever p ≤ 0.5; "present" only when p > 1 − 1/c,
+i.e. above 0.5, 0.9 and **0.99** for c = 2, 10, 100; hold back in between.
+(c = 100 is the Day187 calculation.)
+
+This rule trusts p. We run it on
+
+- **raw p**: the sigmoid output (overconfident, Day182);
+- **temperature p**: temperature fitted on the calibration video (Day182);
+- **oracle temperature p**: temperature fitted on the evaluation video's own
+  labels. Not usable in practice; it shows the best this rule could do with
+  this model;
+- **conformal (Day186)**: pooled, α = 0.1, raw p. One answer in the set →
+  say it; {present, absent} or {} → hold back. This does not look at the
+  costs at all, so it is shown only as a reference.
+
+Cross-video (calibrate on one operation, evaluate on the other) and
+within-video random halves (50 repetitions). Same cached logits as Day182/186.
+
+## Results
+
+### 1. With raw p, the 99% rule does not do what it says
+
+The rule also gives the number of false "present" answers the model itself
+expects: the sum of (1 − p) over the pairs where it said "present".
+
+| c = 100, cross-video | false "present": actual | model expected | held back | cost per pair |
+|---|---|---|---|---|
+| VID05→VID12, raw p | 55 | 1.1 | 6.0% | 0.949 |
+| VID05→VID12, temperature p | **2** | 1.5 | 18.5% | 0.264 |
+| VID12→VID05, raw p | 103 | 2.1 | 8.5% | 0.874 |
+| VID12→VID05, temperature p | **6** | 1.6 | 17.7% | 0.277 |
+
+With raw p, the model expected about 1–2 false "present" answers and made
+55–103. With temperature p the count dropped to 2 and 6, close to the
+oracle (1 and 7). The rule is only as good as the probability it is fed:
+the overconfidence measured on Day182 turns directly into dangerous errors.
+Even with temperature p, VID12→VID05 made about 4 times the expected count.
+
+### 2. The price: "present" is confirmed less often
+
+Fraction of truly present pairs that were answered "present" (temperature p):
+
+| c | VID05→VID12 | VID12→VID05 |
+|---|---|---|
+| 2 | 0.897 | 0.854 |
+| 10 | 0.680 | 0.495 |
+| 100 | **0.239** | **0.180** |
+
+At c = 100 the model says "present" for only about 1 in 4–5 pairs where the
+instrument really is there; the rest are held back (or called absent). For
+CVS this would mean: "achieved" is rarely shown, and "not sure yet" is shown
+for most of the time CVS is actually achieved.
+
+### 3. False "absent" answers do not move
+
+Because a false "absent" costs only 2, the rule says "absent" for every
+p ≤ 0.5, whatever c is. The false "absent" count stays at 158 (VID12) and
+403 (VID05) in every row. In VID12, 121 of the 158 are the rare instruments
+(scissors 29/29 present frames missed, clipper 46/48, bipolar 46/100); in
+VID05, 210 of the 403 are (bipolar 75/98, scissors 27/35, clipper 29/103,
+irrigator 79/106), and grasper adds 125 (of 1,489). For these instruments
+the model mostly answers "absent" with confidence, so no cost setting on the
+"present" side can reach them (Day186 Result 3 showed the same).
+This is the cost setting working as designed, not a fix: if a false
+"not achieved" were costlier, holding back would also appear below 0.5.
+
+### 4. Conformal does not respond to the costs
+
+The conformal rule makes the same decisions for every c, so its cost grows
+with c: at c = 100 it is 2.4 and 1.7 per pair, worse than always saying
+"absent" (0.47 / 0.39). This is not a flaw of conformal prediction: its α
+was chosen without the costs. To use it for asymmetric errors, the α for the
+"present" side would have to be set from the cost (class-conditional
+calibration, Day186 Result 4), which we did not do today.
+
+### 5. Within one video the picture is the same
+
+Within-video random halves (mean of 50) give the same pattern: at c = 100,
+false "present" 52.8 (raw) vs 3.8 (temperature) in VID05, 27.3 vs 0.7 in
+VID12, with temperature p matching the oracle almost exactly. So the
+problem with raw p is the model's overconfidence itself, not only the
+change of operation.
+
+## Interpretation
+
+Discussed with the owner. Points marked *(Claude)* are Claude's additions.
+
+**1. How much holding back is acceptable depends on the task, so the costs
+must be set per task.** For instrument detection, holding back on about 80%
+of the frames where the instrument is present would make the model useless,
+and a false "present" is not dangerous enough to justify c = 100 in the
+first place. For a CVS judgement, the owner's view is that this level of
+holding back can be acceptable: "not sure yet" only means looking a little
+longer or dissecting further, and if CVS never comes, switching to a bail-out
+procedure. What is unacceptable is a false "achieved". The instrument task
+here only shows the *mechanism*; the cost values, and how much holding back
+is tolerable, have to come from the clinical task.
+
+*(Claude)* The 18-24% figure itself does not carry over to a CVS model. How
+much a model must hold back depends on how well it separates the two answers
+for that task; a CVS model could hold back much more or much less.
+
+**2. A cost-based rule is only usable after its probabilities have been
+checked.** The rule is written in terms of p, and with uncorrected p it
+expected 1-2 false "present" answers and made 55-103 (Result 1). So before a
+cost-based display is used, calibration has to be checked on data collected
+the same way as where the model will be used (the Day182 check, and the
+Day186 lesson that the promise holds only when data are drawn the same way).
+This is the condition Kompa et al. (Day187) leave implicit: their eq. 6 is
+only as good as the probabilities it is given. The owner agrees.
+
+**3.** *(Claude)* **Costs cannot reach what the model is confidently wrong
+about.** The missed rare instruments (Result 3) are answered "absent" with
+p ≤ 0.5; no setting of c changes them. For a CVS model, the equivalent would
+be confidently wrong "not achieved" in unusual anatomy. That has to be
+addressed with data and the model itself (Day186: calibrate a CVS model on
+frames around the CVS moment), not with the decision rule.
+
+## Limits of this check
+
+- Instrument presence, not CVS; the costs are invented to make the
+  asymmetry visible, not estimated from clinical outcomes.
+- One frame at a time. A real CVS display would see a run of frames, and
+  "held back for a while, then achieved" is not modelled.
+- Two held-out videos; consecutive frames are nearly identical, so counts
+  like "2 vs 6 false present" rest on few independent events.
+- One cost per error type for all instruments.
+
+## Files (Day188)
+
+- `day188_cost_abstention.py`: all policies, both experiments and the figure.
+- `outputs/day188_results.json`: every number above.
+- `outputs/day188_cost.png`: false "present" (actual vs expected) and cost
+  per pair as c grows, cross-video.
+- `outputs/day188_run_log.txt`: console output.
+
+## References (Day188)
+
+- Kompa, Snoek & Beam. Second opinion needed: communicating uncertainty in
+  medical machine learning. npj Digit Med 4, 4 (2021) (Day187, eq. 6).
+- Guo et al. On Calibration of Modern Neural Networks. ICML 2017
+  (temperature scaling, Day181-182).
+- Angelopoulos & Bates. arXiv:2107.07511 (Day184-186).

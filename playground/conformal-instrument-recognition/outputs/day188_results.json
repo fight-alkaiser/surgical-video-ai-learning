@@ -1,0 +1,574 @@
+{
+  "settings": {
+    "cost_hold": 1.0,
+    "cost_false_absent": 2.0,
+    "costs_false_present": [
+      2.0,
+      10.0,
+      100.0
+    ],
+    "conformal_alpha": 0.1
+  },
+  "cross_video": [
+    {
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "c_false_present": 2.0,
+      "T": 2.5209749944516995,
+      "T_oracle": 2.9285495716025145,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.4671555148182096
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.2409104796822487,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9443935227619921,
+          "false_present": 206,
+          "false_absent": 158,
+          "cost_per_pair": 0.11121295447601588,
+          "present_confirmed": 0.8966644865925442,
+          "expected_false_present": 56.031361894341416
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.2409104796822487,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9443935227619921,
+          "false_present": 206,
+          "false_absent": 158,
+          "cost_per_pair": 0.11121295447601588,
+          "present_confirmed": 0.8966644865925442,
+          "expected_false_present": 157.19637010259046
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.22899480598838987,
+          "frac_say_absent": 0.7490070271921784,
+          "frac_hold": 0.021998166819431713,
+          "answered_accuracy": 0.9537644486098095,
+          "false_present": 154,
+          "false_absent": 142,
+          "cost_per_pair": 0.11243507485487321,
+          "present_confirmed": 0.8796599084368869
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.2409104796822487,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9443935227619921,
+          "false_present": 206,
+          "false_absent": 158,
+          "cost_per_pair": 0.11121295447601588,
+          "present_confirmed": 0.8966644865925442,
+          "expected_false_present": 185.58335681884537
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "c_false_present": 10.0,
+      "T": 2.5209749944516995,
+      "T_oracle": 2.9285495716025145,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.4671555148182096
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.21448212648945922,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.02642835319278949,
+          "answered_accuracy": 0.9584183273183744,
+          "false_present": 107,
+          "false_absent": 158,
+          "cost_per_pair": 0.23816070882981974,
+          "present_confirmed": 0.8482668410725964,
+          "expected_false_present": 9.294207527920072
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.16468072105102352,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.07622975863122518,
+          "answered_accuracy": 0.9675872333388457,
+          "false_present": 38,
+          "false_absent": 158,
+          "cost_per_pair": 0.1825542315918118,
+          "present_confirmed": 0.6801831262262917,
+          "expected_false_present": 30.975508703993725
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.22899480598838987,
+          "frac_say_absent": 0.7490070271921784,
+          "frac_hold": 0.021998166819431713,
+          "answered_accuracy": 0.9537644486098095,
+          "false_present": 154,
+          "false_absent": 142,
+          "cost_per_pair": 0.3006416131989001,
+          "present_confirmed": 0.8796599084368869
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.14802933088909256,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.09288114879315612,
+          "answered_accuracy": 0.9681711013809363,
+          "false_present": 31,
+          "false_absent": 158,
+          "cost_per_pair": 0.18851206843874121,
+          "present_confirmed": 0.6134728580771747,
+          "expected_false_present": 34.12978454544675
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID05",
+      "evaluate_on": "VID12",
+      "c_false_present": 100.0,
+      "T": 2.5209749944516995,
+      "T_oracle": 2.9285495716025145,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.4671555148182096
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.1804155209288115,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.06049495875343722,
+          "answered_accuracy": 0.9653658536585366,
+          "false_present": 55,
+          "false_absent": 158,
+          "cost_per_pair": 0.948976474182707,
+          "present_confirmed": 0.736429038587312,
+          "expected_false_present": 1.1428932376954655
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.056217537427436605,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.1846929422548121,
+          "answered_accuracy": 0.9700206108300543,
+          "false_present": 2,
+          "false_absent": 158,
+          "cost_per_pair": 0.2635197066911091,
+          "present_confirmed": 0.2393721386527142,
+          "expected_false_present": 1.4760240600588546
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.22899480598838987,
+          "frac_say_absent": 0.7490070271921784,
+          "frac_hold": 0.021998166819431713,
+          "answered_accuracy": 0.9537644486098095,
+          "false_present": 154,
+          "false_absent": 142,
+          "cost_per_pair": 2.4179651695692024,
+          "present_confirmed": 0.8796599084368869
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 6546,
+          "frac_say_present": 0.03452490070271922,
+          "frac_say_absent": 0.7590895203177513,
+          "frac_hold": 0.20638557897952947,
+          "answered_accuracy": 0.9693936477382098,
+          "false_present": 1,
+          "false_absent": 158,
+          "cost_per_pair": 0.26993583868011,
+          "present_confirmed": 0.1471550032701112,
+          "expected_false_present": 1.03304382459734
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "c_false_present": 2.0,
+      "T": 2.9285495716025145,
+      "T_oracle": 2.5209749944516995,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.3927505330490405
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.21321961620469082,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9258706467661691,
+          "false_present": 640,
+          "false_absent": 403,
+          "cost_per_pair": 0.1482587064676617,
+          "present_confirmed": 0.8541440463264568,
+          "expected_false_present": 201.3763245652272
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.21321961620469082,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9258706467661691,
+          "false_present": 640,
+          "false_absent": 403,
+          "cost_per_pair": 0.1482587064676617,
+          "present_confirmed": 0.8541440463264568,
+          "expected_false_present": 493.8761482644536
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.15749822316986495,
+          "frac_say_absent": 0.7007107320540157,
+          "frac_hold": 0.1417910447761194,
+          "answered_accuracy": 0.9640579710144928,
+          "false_present": 215,
+          "false_absent": 219,
+          "cost_per_pair": 0.20348258706467662,
+          "present_confirmed": 0.7242128121606949
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.21321961620469082,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.0,
+          "answered_accuracy": 0.9258706467661691,
+          "false_present": 640,
+          "false_absent": 403,
+          "cost_per_pair": 0.1482587064676617,
+          "present_confirmed": 0.8541440463264568,
+          "expected_false_present": 440.0006189871998
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "c_false_present": 10.0,
+      "T": 2.9285495716025145,
+      "T_oracle": 2.5209749944516995,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.3927505330490405
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.16851457000710732,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.04470504619758351,
+          "answered_accuracy": 0.9491109292463359,
+          "false_present": 281,
+          "false_absent": 403,
+          "cost_per_pair": 0.3017057569296375,
+          "present_confirmed": 0.7564241766196164,
+          "expected_false_present": 25.08274917411217
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.09992892679459843,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.11329068941009239,
+          "answered_accuracy": 0.9646521320936198,
+          "false_present": 38,
+          "false_absent": 403,
+          "cost_per_pair": 0.19758351101634683,
+          "present_confirmed": 0.495114006514658,
+          "expected_false_present": 42.95132273676437
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.15749822316986495,
+          "frac_say_absent": 0.7007107320540157,
+          "frac_hold": 0.1417910447761194,
+          "answered_accuracy": 0.9640579710144928,
+          "false_present": 215,
+          "false_absent": 219,
+          "cost_per_pair": 0.32572850035536605,
+          "present_confirmed": 0.7242128121606949
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.11449893390191898,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.09872068230277185,
+          "answered_accuracy": 0.9629366769182242,
+          "false_present": 67,
+          "false_absent": 403,
+          "cost_per_pair": 0.20362473347547974,
+          "present_confirmed": 0.5588128845457836,
+          "expected_false_present": 45.022112759312144
+        }
+      }
+    },
+    {
+      "calibrate_on": "VID12",
+      "evaluate_on": "VID05",
+      "c_false_present": 100.0,
+      "T": 2.9285495716025145,
+      "T_oracle": 2.5209749944516995,
+      "baselines": {
+        "always_hold": 1.0,
+        "always_absent": 0.3927505330490405
+      },
+      "policies": {
+        "cost_rule_raw_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.12821606254442075,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.08500355366027008,
+          "answered_accuracy": 0.9606959763865155,
+          "false_present": 103,
+          "false_absent": 403,
+          "cost_per_pair": 0.8743425728500356,
+          "present_confirmed": 0.6156351791530945,
+          "expected_false_present": 2.0699100853488765
+        },
+        "cost_rule_temperature_p": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.03574982231698649,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.17746979388770434,
+          "answered_accuracy": 0.96465912036637,
+          "false_present": 6,
+          "false_absent": 403,
+          "cost_per_pair": 0.27739872068230276,
+          "present_confirmed": 0.17987694534925805,
+          "expected_false_present": 1.6402396048814871
+        },
+        "conformal_alpha0.1": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.15749822316986495,
+          "frac_say_absent": 0.7007107320540157,
+          "frac_hold": 0.1417910447761194,
+          "answered_accuracy": 0.9640579710144928,
+          "false_present": 215,
+          "false_absent": 219,
+          "cost_per_pair": 1.7009950248756218,
+          "present_confirmed": 0.7242128121606949
+        },
+        "cost_rule_oracle_temperature": {
+          "n_pairs": 14070,
+          "frac_say_present": 0.049182658137882015,
+          "frac_say_absent": 0.7867803837953091,
+          "frac_hold": 0.16403695806680882,
+          "answered_accuracy": 0.9651419826560109,
+          "false_present": 7,
+          "false_absent": 403,
+          "cost_per_pair": 0.2710732054015636,
+          "present_confirmed": 0.24791892870068766,
+          "expected_false_present": 2.0623521547050134
+        }
+      }
+    }
+  ],
+  "within_video_random": [
+    {
+      "video": "VID05",
+      "c_false_present": 2.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.0,
+          "false_present": 319.16,
+          "false_absent": 201.9,
+          "cost_per_pair": 0.14807047456663824,
+          "expected_false_present": 100.71619730312746
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.0,
+          "false_present": 319.16,
+          "false_absent": 201.9,
+          "cost_per_pair": 0.14807047456663824,
+          "expected_false_present": 219.40564598764277
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.04524865018471156,
+          "false_present": 224.06,
+          "false_absent": 161.8,
+          "cost_per_pair": 0.15489911906791703
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.0,
+          "false_present": 319.16,
+          "false_absent": 201.9,
+          "cost_per_pair": 0.14807047456663824,
+          "expected_false_present": 219.6079712121357
+        }
+      }
+    },
+    {
+      "video": "VID05",
+      "c_false_present": 10.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.04460073884626315,
+          "false_present": 141.36,
+          "false_absent": 202.62,
+          "cost_per_pair": 0.30303211139528274,
+          "expected_false_present": 12.62215222888965
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.09869281045751632,
+          "false_present": 34.66,
+          "false_absent": 202.62,
+          "cost_per_pair": 0.2055186132423984,
+          "expected_false_present": 22.288141819766587
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.04599317988064791,
+          "false_present": 223.8,
+          "false_absent": 161.22,
+          "cost_per_pair": 0.4097953964194373
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.09917306052855925,
+          "false_present": 34.18,
+          "false_absent": 202.62,
+          "cost_per_pair": 0.20531685137823247,
+          "expected_false_present": 22.326771318881654
+        }
+      }
+    },
+    {
+      "video": "VID05",
+      "c_false_present": 100.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.08529411764705884,
+          "false_present": 52.8,
+          "false_absent": 201.94,
+          "cost_per_pair": 0.8928928672918441,
+          "expected_false_present": 1.0459591676326523
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.1644813867576016,
+          "false_present": 3.84,
+          "false_absent": 201.94,
+          "cost_per_pair": 0.27642796248934354,
+          "expected_false_present": 1.007104519169845
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.045964762716680874,
+          "false_present": 226.76,
+          "false_absent": 160.48,
+          "cost_per_pair": 3.313506678033532
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.16502415458937197,
+          "false_present": 3.8,
+          "false_absent": 201.94,
+          "cost_per_pair": 0.2764023870417732,
+          "expected_false_present": 1.0116614860436786
+        }
+      }
+    },
+    {
+      "video": "VID12",
+      "c_false_present": 2.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.0,
+          "false_present": 103.32,
+          "false_absent": 79.88,
+          "cost_per_pair": 0.11184371184371183,
+          "expected_false_present": 28.431886813787077
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.0,
+          "false_present": 103.32,
+          "false_absent": 79.88,
+          "cost_per_pair": 0.11184371184371183,
+          "expected_false_present": 93.30386293512481
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.06822954822954821,
+          "false_present": 44.62,
+          "false_absent": 61.38,
+          "cost_per_pair": 0.13294261294261292
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.0,
+          "false_present": 103.32,
+          "false_absent": 79.88,
+          "cost_per_pair": 0.11184371184371183,
+          "expected_false_present": 92.91868064297222
+        }
+      }
+    },
+    {
+      "video": "VID12",
+      "c_false_present": 10.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.026495726495726492,
+          "false_present": 53.38,
+          "false_absent": 79.5,
+          "cost_per_pair": 0.23797313797313793,
+          "expected_false_present": 4.562361032524193
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.09101343101343101,
+          "false_present": 16.44,
+          "false_absent": 79.5,
+          "cost_per_pair": 0.18973137973137974,
+          "expected_false_present": 17.082441233218358
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.06760683760683761,
+          "false_present": 45.86,
+          "false_absent": 61.28,
+          "cost_per_pair": 0.24500610500610498
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.09262515262515261,
+          "false_present": 15.76,
+          "false_absent": 79.5,
+          "cost_per_pair": 0.18926739926739927,
+          "expected_false_present": 17.12806180988371
+        }
+      }
+    },
+    {
+      "video": "VID12",
+      "c_false_present": 100.0,
+      "mean": {
+        "cost_rule_raw_p": {
+          "frac_hold": 0.06042124542124542,
+          "false_present": 27.28,
+          "false_absent": 80.2,
+          "cost_per_pair": 0.942106227106227,
+          "expected_false_present": 0.5706189028779112
+        },
+        "cost_rule_temperature_p": {
+          "frac_hold": 0.20523199023199024,
+          "false_present": 0.74,
+          "false_absent": 80.2,
+          "cost_per_pair": 0.27678266178266175,
+          "expected_false_present": 0.5332095143745661
+        },
+        "conformal_alpha0.1": {
+          "frac_hold": 0.06775946275946275,
+          "false_present": 45.14,
+          "false_absent": 61.16,
+          "cost_per_pair": 1.482997557997558
+        },
+        "cost_rule_oracle_temperature": {
+          "frac_hold": 0.2054395604395604,
+          "false_present": 0.58,
+          "false_absent": 80.2,
+          "cost_per_pair": 0.27210622710622706,
+          "expected_false_present": 0.5318148428248486
+        }
+      }
+    }
+  ]
+}

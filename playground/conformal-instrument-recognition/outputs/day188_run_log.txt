@@ -1,0 +1,78 @@
+=== Experiment 1: cross-video ===
+
+VID05->VID12  c_fp=2 (say present only if p > 0.50)  T=2.52  T_oracle=2.93  baselines: always_hold 1.000, always_absent 0.467
+  cost_rule_raw_p                present 0.241 absent 0.759 hold 0.000 | acc 0.944 | FP  206 FA  158 | cost/pair 0.111 | expected FP 56.0
+  cost_rule_temperature_p        present 0.241 absent 0.759 hold 0.000 | acc 0.944 | FP  206 FA  158 | cost/pair 0.111 | expected FP 157.2
+  conformal_alpha0.1             present 0.229 absent 0.749 hold 0.022 | acc 0.954 | FP  154 FA  142 | cost/pair 0.112
+  cost_rule_oracle_temperature   present 0.241 absent 0.759 hold 0.000 | acc 0.944 | FP  206 FA  158 | cost/pair 0.111 | expected FP 185.6
+
+VID05->VID12  c_fp=10 (say present only if p > 0.90)  T=2.52  T_oracle=2.93  baselines: always_hold 1.000, always_absent 0.467
+  cost_rule_raw_p                present 0.214 absent 0.759 hold 0.026 | acc 0.958 | FP  107 FA  158 | cost/pair 0.238 | expected FP 9.3
+  cost_rule_temperature_p        present 0.165 absent 0.759 hold 0.076 | acc 0.968 | FP   38 FA  158 | cost/pair 0.183 | expected FP 31.0
+  conformal_alpha0.1             present 0.229 absent 0.749 hold 0.022 | acc 0.954 | FP  154 FA  142 | cost/pair 0.301
+  cost_rule_oracle_temperature   present 0.148 absent 0.759 hold 0.093 | acc 0.968 | FP   31 FA  158 | cost/pair 0.189 | expected FP 34.1
+
+VID05->VID12  c_fp=100 (say present only if p > 0.99)  T=2.52  T_oracle=2.93  baselines: always_hold 1.000, always_absent 0.467
+  cost_rule_raw_p                present 0.180 absent 0.759 hold 0.060 | acc 0.965 | FP   55 FA  158 | cost/pair 0.949 | expected FP 1.1
+  cost_rule_temperature_p        present 0.056 absent 0.759 hold 0.185 | acc 0.97 | FP    2 FA  158 | cost/pair 0.264 | expected FP 1.5
+  conformal_alpha0.1             present 0.229 absent 0.749 hold 0.022 | acc 0.954 | FP  154 FA  142 | cost/pair 2.418
+  cost_rule_oracle_temperature   present 0.035 absent 0.759 hold 0.206 | acc 0.969 | FP    1 FA  158 | cost/pair 0.270 | expected FP 1.0
+
+VID12->VID05  c_fp=2 (say present only if p > 0.50)  T=2.93  T_oracle=2.52  baselines: always_hold 1.000, always_absent 0.393
+  cost_rule_raw_p                present 0.213 absent 0.787 hold 0.000 | acc 0.926 | FP  640 FA  403 | cost/pair 0.148 | expected FP 201.4
+  cost_rule_temperature_p        present 0.213 absent 0.787 hold 0.000 | acc 0.926 | FP  640 FA  403 | cost/pair 0.148 | expected FP 493.9
+  conformal_alpha0.1             present 0.157 absent 0.701 hold 0.142 | acc 0.964 | FP  215 FA  219 | cost/pair 0.203
+  cost_rule_oracle_temperature   present 0.213 absent 0.787 hold 0.000 | acc 0.926 | FP  640 FA  403 | cost/pair 0.148 | expected FP 440.0
+
+VID12->VID05  c_fp=10 (say present only if p > 0.90)  T=2.93  T_oracle=2.52  baselines: always_hold 1.000, always_absent 0.393
+  cost_rule_raw_p                present 0.169 absent 0.787 hold 0.045 | acc 0.949 | FP  281 FA  403 | cost/pair 0.302 | expected FP 25.1
+  cost_rule_temperature_p        present 0.100 absent 0.787 hold 0.113 | acc 0.965 | FP   38 FA  403 | cost/pair 0.198 | expected FP 43.0
+  conformal_alpha0.1             present 0.157 absent 0.701 hold 0.142 | acc 0.964 | FP  215 FA  219 | cost/pair 0.326
+  cost_rule_oracle_temperature   present 0.114 absent 0.787 hold 0.099 | acc 0.963 | FP   67 FA  403 | cost/pair 0.204 | expected FP 45.0
+
+VID12->VID05  c_fp=100 (say present only if p > 0.99)  T=2.93  T_oracle=2.52  baselines: always_hold 1.000, always_absent 0.393
+  cost_rule_raw_p                present 0.128 absent 0.787 hold 0.085 | acc 0.961 | FP  103 FA  403 | cost/pair 0.874 | expected FP 2.1
+  cost_rule_temperature_p        present 0.036 absent 0.787 hold 0.177 | acc 0.965 | FP    6 FA  403 | cost/pair 0.277 | expected FP 1.6
+  conformal_alpha0.1             present 0.157 absent 0.701 hold 0.142 | acc 0.964 | FP  215 FA  219 | cost/pair 1.701
+  cost_rule_oracle_temperature   present 0.049 absent 0.787 hold 0.164 | acc 0.965 | FP    7 FA  403 | cost/pair 0.271 | expected FP 2.1
+
+=== Experiment 2: within-video random split (50 repetitions, mean) ===
+
+VID05 c_fp=2
+  cost_rule_raw_p                hold 0.000 FP 319.2 FA 201.9 cost/pair 0.148 expected FP 100.7
+  cost_rule_temperature_p        hold 0.000 FP 319.2 FA 201.9 cost/pair 0.148 expected FP 219.4
+  conformal_alpha0.1             hold 0.045 FP 224.1 FA 161.8 cost/pair 0.155
+  cost_rule_oracle_temperature   hold 0.000 FP 319.2 FA 201.9 cost/pair 0.148 expected FP 219.6
+
+VID05 c_fp=10
+  cost_rule_raw_p                hold 0.045 FP 141.4 FA 202.6 cost/pair 0.303 expected FP 12.6
+  cost_rule_temperature_p        hold 0.099 FP 34.7 FA 202.6 cost/pair 0.206 expected FP 22.3
+  conformal_alpha0.1             hold 0.046 FP 223.8 FA 161.2 cost/pair 0.410
+  cost_rule_oracle_temperature   hold 0.099 FP 34.2 FA 202.6 cost/pair 0.205 expected FP 22.3
+
+VID05 c_fp=100
+  cost_rule_raw_p                hold 0.085 FP 52.8 FA 201.9 cost/pair 0.893 expected FP 1.0
+  cost_rule_temperature_p        hold 0.164 FP 3.8 FA 201.9 cost/pair 0.276 expected FP 1.0
+  conformal_alpha0.1             hold 0.046 FP 226.8 FA 160.5 cost/pair 3.314
+  cost_rule_oracle_temperature   hold 0.165 FP 3.8 FA 201.9 cost/pair 0.276 expected FP 1.0
+
+VID12 c_fp=2
+  cost_rule_raw_p                hold 0.000 FP 103.3 FA 79.9 cost/pair 0.112 expected FP 28.4
+  cost_rule_temperature_p        hold 0.000 FP 103.3 FA 79.9 cost/pair 0.112 expected FP 93.3
+  conformal_alpha0.1             hold 0.068 FP 44.6 FA 61.4 cost/pair 0.133
+  cost_rule_oracle_temperature   hold 0.000 FP 103.3 FA 79.9 cost/pair 0.112 expected FP 92.9
+
+VID12 c_fp=10
+  cost_rule_raw_p                hold 0.026 FP 53.4 FA 79.5 cost/pair 0.238 expected FP 4.6
+  cost_rule_temperature_p        hold 0.091 FP 16.4 FA 79.5 cost/pair 0.190 expected FP 17.1
+  conformal_alpha0.1             hold 0.068 FP 45.9 FA 61.3 cost/pair 0.245
+  cost_rule_oracle_temperature   hold 0.093 FP 15.8 FA 79.5 cost/pair 0.189 expected FP 17.1
+
+VID12 c_fp=100
+  cost_rule_raw_p                hold 0.060 FP 27.3 FA 80.2 cost/pair 0.942 expected FP 0.6
+  cost_rule_temperature_p        hold 0.205 FP 0.7 FA 80.2 cost/pair 0.277 expected FP 0.5
+  conformal_alpha0.1             hold 0.068 FP 45.1 FA 61.2 cost/pair 1.483
+  cost_rule_oracle_temperature   hold 0.205 FP 0.6 FA 80.2 cost/pair 0.272 expected FP 0.5
+
+Saved /Users/katsutoshimakino/GitHub/surgical-video-ai-learning/playground/conformal-instrument-recognition/outputs/day188_results.json
+Saved /Users/katsutoshimakino/GitHub/surgical-video-ai-learning/playground/conformal-instrument-recognition/outputs/day188_cost.png
