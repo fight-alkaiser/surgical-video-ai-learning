@@ -194,6 +194,9 @@ Claude Code.
 - `outputs/day190_paths.png`: paths (seed 0), and samples at 1 and 4 steps.
 - `outputs/day190_steps.png`: off-target and sliced Wasserstein against steps.
 - `outputs/day190_run_log.txt`: console output.
+- `day190_linkedin_figure.py` → `outputs/day190_linkedin.png`: one summary
+  figure for the post (seed-0 models retrained identically; 1-RF long left
+  out as it looks the same as 1-RF).
 
 ## References
 
