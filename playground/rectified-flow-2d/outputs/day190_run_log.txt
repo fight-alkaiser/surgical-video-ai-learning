@@ -1,0 +1,11 @@
+seed 0: training seconds {'1-RF': 14.9, '1-RF long': 14.2, '2-RF': 17.7, 'OT-CFM': 32.7}
+seed 1: training seconds {'1-RF': 14.2, '1-RF long': 14.2, '2-RF': 17.9, 'OT-CFM': 32.5}
+seed 2: training seconds {'1-RF': 14.2, '1-RF long': 14.5, '2-RF': 17.7, 'OT-CFM': 32.9}
+
+mean over seeds (min-max)
+1-RF       | 1st off 1.000 sw 2.697 | 2st off 0.722 sw 0.902 | 4st off 0.202 sw 0.401 | 10st off 0.068 sw 0.292 | 100st off 0.033 sw 0.267 | straightness 3.030 (2.887-3.233)
+1-RF long  | 1st off 1.000 sw 2.715 | 2st off 0.663 sw 0.791 | 4st off 0.169 sw 0.354 | 10st off 0.057 sw 0.203 | 100st off 0.021 sw 0.166 | straightness 2.973 (2.892-3.072)
+2-RF       | 1st off 0.097 sw 0.261 | 2st off 0.093 sw 0.260 | 4st off 0.088 sw 0.260 | 10st off 0.073 sw 0.261 | 100st off 0.053 sw 0.265 | straightness 0.001 (0.001-0.001)
+OT-CFM     | 1st off 0.163 sw 0.172 | 2st off 0.125 sw 0.154 | 4st off 0.081 sw 0.145 | 10st off 0.053 sw 0.144 | 100st off 0.030 sw 0.147 | straightness 0.010 (0.009-0.010)
+data floor: {'off_target': 0.010333333474894365, 'sliced_w': 0.11269629384795178}
+python3 day190_rectified_flow.py  416.41s user 55.74s system 188% cpu 4:09.98 total
